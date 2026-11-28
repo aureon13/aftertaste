@@ -1,9 +1,15 @@
 # Aftertaste
-A lightweight personal music discovery journal built with plain HTML, CSS, and JavaScript.
+A lightweight personal album discovery journal built with plain HTML, CSS and JavaScript.
 
-## Deploy with GitHub Pages
-1. Put `index.html`, `style.css`, and `script.js` in the repository root.
-2. In GitHub: Settings → Pages → Deploy from a branch → select `main` and `/ (root)`.
-3. Save. No build step, npm, or framework required.
+## Features
+- Album collection grid, search and sorting
+- Spotify links open in Spotify
+- 1–5 star ratings instead of written reviews
+- Automatic cover/title lookup via Spotify's public oEmbed endpoint when possible
+- Manual cover URL fallback
+- Local browser storage
 
-Albums and reviews are stored in the browser's LocalStorage. This starter includes sample entries. Spotify metadata lookup is not yet connected.
+## Use
+Open `index.html` in a browser or publish the files from the repository root using GitHub Pages.
+
+Automatic metadata lookup uses Spotify's oEmbed endpoint and may fail for some links or browser/network conditions. If it fails, enter album details and cover URL manually.
