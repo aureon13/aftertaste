@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <title>Aftertaste — music discovery journal</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">a.</span><span>aftertaste</span></a>
+    <div class="top-note">A PERSONAL MUSIC JOURNAL</div>
+    <button class="add-trigger" id="openModal"><span>＋</span> Add album</button>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">YOUR SOUNDTRACK, YOUR STORY</p><h1>Music stays.<br><em>Write it down.</em></h1><p class="intro">A little space for the albums you discover<br>and the feelings they leave behind.</p></div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="vinyl"><div class="vinyl-label"><span>AFTER<br> TASTE</span></div></div><div class="spark spark-one">✳</div><div class="spark spark-two">✦</div></div>
+    </section>
+    <section class="collection-head"><div><p class="eyebrow">THE COLLECTION</p><h2>Your albums <span id="albumCount">0</span></h2></div><div class="controls"><label class="search"><span>⌕</span><input id="search" placeholder="Search albums or artists" autocomplete="off"></label><select id="sort"><option value="newest">Recently added</option><option value="oldest">Oldest first</option><option value="title">Alphabetical</option></select></div></section>
+    <section id="albumGrid" class="album-grid"></section>
+    <section id="emptyState" class="empty"><div class="empty-disc">◉</div><h3>Your collection is waiting.</h3><p>Start with an album that stayed with you.</p><button class="add-trigger secondary" id="emptyAdd">＋ Add your first album</button></section>
+  </main>
+  <footer><span>AFTERTASTE</span><span>MADE FOR MUSICAL DISCOVERIES</span></footer>
+  <dialog id="albumModal"><form id="albumForm" method="dialog"><button class="close" type="button" id="closeModal">×</button><p class="eyebrow">NEW DISCOVERY</p><h2>Add an album</h2><label class="field-label">Spotify album link<input id="spotifyLink" type="url" placeholder="https://open.spotify.com/album/..." required></label><div class="form-row"><label class="field-label">Album title<input id="albumTitle" placeholder="Album name" required></label><label class="field-label">Artist<input id="artistName" placeholder="Artist name" required></label></div><label class="field-label">Cover image URL <span class="optional">(optional)</span><input id="coverUrl" type="url" placeholder="https://..."></label><label class="field-label">Your review<textarea id="reviewText" rows="4" placeholder="What did this album make you feel?" required></textarea></label><button class="save-button" type="submit">Save to collection <span>↗</span></button></form></dialog>
+  <script src="./script.js"></script>
+</body>
+</html>
